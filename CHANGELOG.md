@@ -2,6 +2,15 @@
 
 本项目的重要变更记录在此文件中。npm 核心包版本遵循 Semantic Versioning。
 
+## [1.0.5](https://github.com/cixiangtao/acer-almanac/compare/v1.0.4...v1.0.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump vite-plus from 0.2.6 to 1.1.0 ([#21](https://github.com/cixiangtao/acer-almanac/issues/21)) ([b9512d9](https://github.com/cixiangtao/acer-almanac/commit/b9512d94bf3d10a67849955e5ace74c90a72a318))
+* **deps:** bump vite-plus from 1.1.0 to 1.3.0 ([#23](https://github.com/cixiangtao/acer-almanac/issues/23)) ([cc00882](https://github.com/cixiangtao/acer-almanac/commit/cc00882dc3e7a129c30a99ebbe25e72366bf7a06))
+* **deps:** bump vite-plus from 1.3.0 to 1.5.1 ([#26](https://github.com/cixiangtao/acer-almanac/issues/26)) ([610c7a9](https://github.com/cixiangtao/acer-almanac/commit/610c7a9e6a1c43fdefe13b980ebc5f8f90bad866))
+
 ## [1.0.4](https://github.com/cixiangtao/acer-almanac/compare/v1.0.3...v1.0.4) (2026-08-10)
 
 
